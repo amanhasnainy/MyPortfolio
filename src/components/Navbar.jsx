@@ -102,7 +102,7 @@ function Navbar() {
               className="relative px-2 sm:px-4 py-2 text-lg font-extrabold text-gray-800 dark:text-gray-100 hover:scale-105 transition-transform"
             >
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-indigo-600 dark:from-amber-300 dark:to-orange-400">
-                RISHABH
+                AMAN
               </span>
             </button>
             <LayoutGroup id="nav">

@@ -105,7 +105,7 @@ function Footer() {
         
         <div className="flex gap-8 text-4xl text-gray-800 dark:text-gray-300">
           <motion.a
-            href="https://www.linkedin.com/in/rishabh-giri-rg024/"
+            href="https://www.linkedin.com/in/aman-hasnainy-2b338b307/"
             target="_blank" rel="noopener noreferrer"
             whileHover={{ y: -5, scale: 1.1 }} whileTap={{ scale: 0.95 }}
             className="hover:text-blue-600 transition-colors duration-300 dark:hover:text-amber-400"
@@ -113,7 +113,7 @@ function Footer() {
           ><FaLinkedin /></motion.a>
           
           <motion.a
-            href="https://github.com/rishabbh-024"
+            href="https://github.com/amanhasnainy"
             target="_blank" rel="noopener noreferrer"
             whileHover={{ y: -5, scale: 1.1 }} whileTap={{ scale: 0.95 }}
             className="hover:text-blue-600 transition-colors duration-300 dark:hover:text-amber-400"
@@ -121,7 +121,7 @@ function Footer() {
           ><FaGithub /></motion.a>
           
           <motion.a
-            href="mailto:rishabhgiri054@gmail.com"
+            href="mailto:hasnainyaman@gmail.com"
             whileHover={{ y: -5, scale: 1.1 }} whileTap={{ scale: 0.95 }}
             className="hover:text-blue-600 transition-colors duration-300 dark:hover:text-amber-400"
             aria-label="Send an email"
@@ -130,7 +130,7 @@ function Footer() {
 
         <div className="mt-6 border-t border-gray-600/20 dark:border-white/20 w-full max-w-lg pt-6">
           <p className="text-sm text-gray-700 dark:text-white/80">
-            &copy; {currentYear} Rishabh Giri. All Rights Reserved.
+            &copy; {currentYear} Aman . All Rights Reserved.
           </p>
         </div>
       </div>

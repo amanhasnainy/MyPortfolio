@@ -10,7 +10,7 @@ function Certifications() {
       description:
         "Successfully completed Cisco's Python Essentials I course, demonstrating proficiency in foundational Python programming concepts, including data types, I/O, and control flow.",
       year: "2025",
-      view: "https://www.credly.com/badges/fa93b779-046b-47c6-8fe2-dd9c99ea3f79/public_url",
+      view: "",
     },
     {
       title: "Cisco Python Essentials II",
@@ -18,7 +18,7 @@ function Certifications() {
       description:
         "Mastered advanced Python concepts, including modules, packages, object-oriented programming, and file processing, by completing the second course in the Cisco Python series.",
       year: "2025",
-      view: "https://www.credly.com/badges/4ae1c2db-49b6-4157-b4f8-991c31e47abd/public_url",
+      view: "",
     },
     {
       title: "MongoDB Basics",
@@ -26,7 +26,7 @@ function Certifications() {
       description:
         "Acquired essential skills in NoSQL database operations, data modeling, and the Aggregation Framework through hands-on training with MongoDB.",
       year: "2025",
-      view: "https://www.credly.com/badges/5fb92a17-01db-4507-8922-4f690ef8960a/public_url",
+      view: "",
     },
     {
       title: "Analyze Sentiment with Natural Language API",
@@ -34,7 +34,7 @@ function Certifications() {
       description:
         "Earned a skill badge for using Google Cloud's NLP tools in machine learning projects, demonstrating strong team collaboration and delivering high-impact results.",
       year: "2025",
-      view: "https://www.credly.com/badges/c866c600-75c9-4a7f-8362-86097d9ac2fb/public_url",
+      view: "",
     },
   ];
 
@@ -109,9 +109,6 @@ function Certifications() {
                     <span className="text-sm font-semibold text-gray-500 dark:text-gray-400 mb-2 block">{certificateList[activeIndex].year}</span>
                     <h3 className="text-2xl font-bold text-blue-600 dark:text-amber-300 mb-4">{certificateList[activeIndex].title}</h3>
                     <p className="text-gray-700 dark:text-gray-300 mb-6">{certificateList[activeIndex].description}</p>
-                    <a href={certificateList[activeIndex].view} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 text-sm font-semibold text-blue-600 dark:text-amber-300 group">
-                      View Credential <FaExternalLinkAlt className="transition-transform group-hover:translate-x-1"/>
-                    </a>
                   </motion.div>
                 </AnimatePresence>
               </div>
@@ -138,9 +135,6 @@ function Certifications() {
                       <motion.div initial={{ height: 0, opacity: 0 }} animate={{ height: 'auto', opacity: 1 }} exit={{ height: 0, opacity: 0 }} transition={{ duration: 0.4, ease: "easeInOut" }} className="bg-white dark:bg-gray-800">
                         <div className="p-4 border-t border-gray-200 dark:border-gray-700">
                           <p className="text-sm text-gray-700 dark:text-gray-300 mb-4">{item.description}</p>
-                          <a href={item.view} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 text-sm font-semibold text-blue-600 dark:text-amber-300">
-                           <FaExternalLinkAlt /> View Credential
-                          </a>
                         </div>
                       </motion.div>
                     )}

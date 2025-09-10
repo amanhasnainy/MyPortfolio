@@ -5,46 +5,46 @@ import { motion, AnimatePresence, useInView } from "framer-motion";
 function Projects() {
   const projectData = [
     {
-      title: "DeepWave",
+      title: "Drive Clone",
       description:
-        "Developed a sound therapy web application to help users manage stress, anxiety, and depression through personalized calming audio experiences.",
+        "Built a Google Drive Clone using MERN stack with secure JWT authentication. Enabled users to upload, manage, and access files seamlessly with a responsive UI.",
       tech: ["React.jsx", "TailwindCSS", "APIs", "Node.js", "MongoDB", "Express.js","VS Code"],
-      github: "https://github.com/rishabh-024/DeepWave",
+      github: "https://github.com/amanhasnainy/Drive-Clone",
     },
     {
-      title: "Portfolio Website",
+      title: "AI-Powerd Pathpilot",
       description:
-        "My personal portfolio, designed and built to showcase my skills and projects using modern frontend technologies.",
-      tech: ["React.jsx", "TailwindCSS", "Framer Motion"],
-      github: "https://github.com/rishabh-024/MyPortfolio",
+        "Created PathPilot, an AI-powered career navigation tool at HackIndia Hackathon. Designed to provide personalized career recommendations using ML-based insights.",
+      tech: ["React.jsx", "TailwindCSS", "Framer Motion","Gemini"],
+      github: "https://github.com/amanhasnainy/Pathpilot",
     },
     {
-      title: "Tumor Detector",
+      title: "Todo list",
       description:
-        "A deep learning model to detect brain tumors from MRI scans using a custom CNN-based architecture.",
-      tech: ["Python", "TensorFlow", "Keras", "Matplotlib","Goolge Colab"],
-      github: "https://github.com/rishabh-024/DeepDetect",
+        "Built a To-Do List web app using React.js for task management. Implemented CRUD operations with a simple and responsive UI.",
+      tech: ["React.jsx", "TailwindCSS", "APIs", "Node.js", "MongoDB", "Express.js","VS Code"],
+      github: "https://github.com/amanhasnainy/ToDoList",
     },
     {
-      title: "EduNest",
+      title: "Tic Tac Toe",
       description:
-        "A modern eCommerce web app for stationery products, designed with a clean interface and smooth navigation to make online shopping simple, stylish, and user-friendly.",
+        "Developed a Tic-Tac-Toe game using HTML, CSS, and JavaScript. Added interactive gameplay with win detection and responsive design.A modern eCommerce web app for stationery products, designed with a clean interface and smooth navigation to make online shopping simple, stylish, and user-friendly.",
         tech: ["HTML", "CSS", "JavaScript"],
-      github: "https://github.com/rishabh-024/Online_Stationary",
+      github: "https://github.com/amanhasnainy/TicTacToe",
     },
     {
-      title: "Emotion Detector",
+      title: "Rock-Paper-Scissors",
       description:
-        "An emotion detection system that captures live facial expressions and classifies human emotions in real-time.",
-      tech: ["Python", "MobileNet", "OpenCV"],
-      github: "https://github.com/rishabh-024/Emotion-Detector",
+        "Created a Rock-Paper-Scissors game using HTML, CSS, and JavaScript. Implemented dynamic user vs computer gameplay with instant result display.An emotion detection system that captures live facial expressions and classifies human emotions in real-time.",
+      tech: ["HTML", "CSS", "JavaScript"],
+      github: "https://github.com/amanhasnainy/RockPaperScissor",
     },
     {
-      title: "Cosmic Explorer",
+      title: "Business Project",
       description:
-        "A fully interactive educational web application that brings the solar system to life for students.",
+        "Developed a multi-domain business project featuring School, Hospital, and Travel websites.A fully interactive educational web application that brings the solar system to life for students.",
       tech: ["React.jsx", "TailwindCSS", "JavaScript"],
-      github: "https://github.com/rishabh-024/Cosmic-Explorer",
+      github: "https://github.com/amanhasnainy/Business_project",
     },
   ];
 

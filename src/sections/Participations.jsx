@@ -37,7 +37,6 @@ function Participation() {
             "Competed in a fast-paced coding sprint, solving algorithmic challenges and optimizing solutions under strict deadlines.",
         icon: <FaCode />,
         date: "11 APRIL 2025",
-        view: "https://drive.google.com/file/d/1uTdf0QCum-CobYpa0v6ZPzo7H-Q3rq4Q/view?usp=drive_link",
         },
         {
         title: "DebateSphere Participation",
@@ -46,7 +45,6 @@ function Participation() {
             "Showcased strong critical thinking and persuasive communication skills in a formal debate on emerging tech ethics.",
         icon: <FaUsers />,
         date: "25 APRIL 2025",
-        view: "https://drive.google.com/file/d/1N0tHwOLO3CP8Dx03MBz_KAuwFC1Y8--y/view?usp=sharing",
         },
         {
         title: "TRAILER MAKING COMPETITION BY NETFLIX | FICCI",
@@ -55,7 +53,6 @@ function Participation() {
             "Actively participated in Trailer Making Comprtition organised by Netflix and FICCI. Grateful to be part of the FICCI Trailer Making Competition at WAVES 2025",
         icon: <FaTrophy />,
         date: "30 April 2025",
-        view:"https://www.verix.io/credential/64798734-cafe-4203-89b5-03fb0100f980/"
         },
         {
         title: "HackIndia Regional Finalist",
@@ -64,7 +61,6 @@ function Participation() {
             "Collaborated as a frontend developer to build 'PathPilot' – an AI-powered platform providing personalized career guidance and structured roadmaps for students.",
         icon: <FaLaptopCode />,
         date: "9 MAY 2025",
-        view: "https://drive.google.com/file/d/1OPrDCcrtaauAct5y083WyaZTi1ETu1oS/view?usp=drive_link",
         },      
     ];
 
@@ -144,11 +140,7 @@ function Participation() {
                                 </div>
                                 <h3 className="text-lg font-bold text-gray-900 dark:text-gray-100 mb-2">{event.title}</h3>
                                 <p className="text-sm text-gray-700 dark:text-gray-300 mb-4">{event.description}</p>
-                                {event.view && (
-                                  <a href={event.view} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 text-sm font-semibold text-blue-600 dark:text-amber-300 group-hover:underline">
-                                    View Certificate <FaExternalLinkAlt className="transition-transform group-hover:translate-x-1"/>
-                                  </a>
-                                )}
+                              
                               </div>
                             </motion.div>
                           </div>

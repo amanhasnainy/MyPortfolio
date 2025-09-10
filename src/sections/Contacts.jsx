@@ -103,11 +103,11 @@ function Contact() {
                             <div className="space-y-4 text-gray-700 dark:text-gray-300">
                                 <a href="mailto:rishabhgiri054@gmail.com" className="flex items-center gap-4 group">
                                     <FaEnvelope className="text-blue-600 dark:text-amber-300 text-xl"/>
-                                    <span className="group-hover:underline">rishabhgiri054@gmail.com</span>
+                                    <span className="group-hover:underline">hasnainyaman@gmail.com</span>
                                 </a>
                                 <div className="flex items-center gap-4">
                                     <FaPhoneAlt className="text-blue-600 dark:text-amber-300 text-xl" />
-                                    <span>+91 9654839097</span>
+                                    <span>+91 7531910016</span>
                                 </div>
                                 <div className="flex items-center gap-4">
                                     <FaMapMarkerAlt className="text-blue-600 dark:text-amber-300 text-xl" />
@@ -118,15 +118,15 @@ function Contact() {
                         <div className="mt-8">
                             <h4 className="font-bold text-gray-800 dark:text-white mb-4">Follow Me</h4>
                             <div className="flex gap-6">
-                                <motion.a href="https://github.com/rishabbh-024" target="_blank" rel="noopener noreferrer" whileHover={{ y: -4, scale: 1.1 }} className="text-3xl text-gray-600 dark:text-gray-400 hover:text-blue-600 dark:hover:text-amber-300"><FaGithub /></motion.a>
-                                <motion.a href="https://www.linkedin.com/in/rishabh-giri-rg024/" target="_blank" rel="noopener noreferrer" whileHover={{ y: -4, scale: 1.1 }} className="text-3xl text-gray-600 dark:text-gray-400 hover:text-blue-600 dark:hover:text-amber-300"><FaLinkedin /></motion.a>
+                                <motion.a href="https://github.com/amanhasnainy" target="_blank" rel="noopener noreferrer" whileHover={{ y: -4, scale: 1.1 }} className="text-3xl text-gray-600 dark:text-gray-400 hover:text-blue-600 dark:hover:text-amber-300"><FaGithub /></motion.a>
+                                <motion.a href="https://www.linkedin.com/in/aman-hasnainy-2b338b307/" target="_blank" rel="noopener noreferrer" whileHover={{ y: -4, scale: 1.1 }} className="text-3xl text-gray-600 dark:text-gray-400 hover:text-blue-600 dark:hover:text-amber-300"><FaLinkedin /></motion.a>
                             </div>
                         </div>
                     </motion.div>
                     
                     <motion.form
                         ref={form}
-                        onSubmit={sendEmail}
+                        
                         initial={{ opacity: 0, x: 50 }}
                         animate={{ opacity: 1, x: 0 }}
                         transition={{ duration: 0.6, ease: 'easeOut' }}

@@ -1,4 +1,4 @@
-import mypic from "../assets/mypic.webp";
+import AmanPic from "../assets/AmanPic.png";
 import { motion } from "framer-motion";
 import { FaDownload, FaPaperPlane } from "react-icons/fa";
 import { useState, useEffect } from "react";
@@ -109,7 +109,7 @@ function Hero() {
           <motion.h1 variants={itemVariants} className="text-4xl sm:text-6xl font-extrabold leading-tight tracking-tight text-gray-900 dark:text-white">
             Hi, I'm{' '}
             <span className="text-blue-700 dark:text-amber-300 drop-shadow-[0_2px_4px_rgba(252,211,77,0.3)]">
-              Rishabh
+              Aman
             </span>
           </motion.h1>
           
@@ -127,8 +127,8 @@ function Hero() {
 
           <motion.div variants={itemVariants} className="flex flex-col sm:flex-row gap-4 mt-6">
             <motion.a
-              href="/resume.pdf"
-              download="Rishabh-Giri-Resume.pdf"
+              href="/AmanResume2.pdf"
+              download="Aman-Resume.pdf"
               className="inline-flex items-center justify-center gap-2 bg-gray-900 text-white dark:bg-amber-300 dark:text-gray-900 px-8 py-3 rounded-full font-bold shadow-lg"
               whileHover={{ scale: 1.05, y: -5, boxShadow: '0 10px 20px rgba(0,0,0,0.2)' }}
               whileTap={{ scale: 0.95 }}
@@ -159,8 +159,8 @@ function Hero() {
             transition={{ duration: 1.0, ease: 'easeOut' }}
           >
             <motion.img
-              src={mypic}
-              alt="Rishabh's profile"
+              src={AmanPic}
+              alt="Aman's profile"
               className="relative z-10 h-60 w-60 md:h-72 md:w-72 object-cover rounded-full 
                          shadow-[0_0_40px_rgba(0,0,0,0.2)] dark:shadow-[0_0_50px_rgba(252,211,77,0.3)] border-4 border-white/30"
               animate={{ y: [0, -10, 0] }}
