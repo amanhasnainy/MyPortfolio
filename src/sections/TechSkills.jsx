@@ -95,8 +95,8 @@ function Skills() {
         { name: 'OOPs' },
         { name: 'DBMS' },
         { name: 'Operating Systems' },
-        { name: 'Poster Designing' },
-        { name: 'Video Editing' },
+        { name: 'Software Engineering Principles' },
+        { name: 'Problem-Solving & Critical Thinking' },
     ]
   };
 

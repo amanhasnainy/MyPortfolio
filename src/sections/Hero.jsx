@@ -114,15 +114,14 @@ function Hero() {
           </motion.h1>
           
           <motion.p variants={itemVariants} className="text-lg sm:text-xl font-medium text-gray-800 dark:text-white/90">
-            Web Development &middot;{' '}
+          Full-Stack Development &middot;{' '}
             <span className="text-blue-700 dark:text-amber-300">
-              AI Agents' Development
+            Data Science' AI Agents
             </span>
           </motion.p>
           
           <motion.p variants={itemVariants} className="max-w-xl text-md text-gray-700 dark:text-white/80 mt-2 leading-relaxed">
-            Final-year B.Tech student specializing in Artificial Intelligence and Machine Learning with hands-on experience in Python,
-            Scikit-learn, and TensorFlow.
+          Final-year B.Tech student in Computer Science specializing in Data Science. I have hands-on experience in building AI-powered solutions and modern web applications using Python, Scikit-learn, TensorFlow, and the MERN stack.
           </motion.p>
 
           <motion.div variants={itemVariants} className="flex flex-col sm:flex-row gap-4 mt-6">
